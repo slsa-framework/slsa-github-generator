@@ -2,7 +2,8 @@
 
 This project has been archived. We recommend
 [GitHub artifact attestations](https://docs.github.com/en/actions/concepts/security/artifact-attestations),
-a built-in solution for generating SLSA provenance on GitHub. We recommend using
+a built-in solution for generating SLSA provenance on GitHub. You may use
+[slsa-framework/verifier](https://github.com/slsa-framework/verifier) or
 [gh attestation verify](https://cli.github.com/manual/gh_attestation_verify) to verify these attestations.
 
 For client developers, we recommend https://github.com/slsa-framework/attester. Attestations
