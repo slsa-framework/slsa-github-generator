@@ -9,4 +9,5 @@ For client developers, we recommend https://github.com/slsa-framework/attester. 
 can be verified with https://github.com/slsa-framework/verifier.
 
 We also maintain https://github.com/slsa-framework/actions, a collection of GitHub
-Actions for generating L3 Build provenance along with other SLSA attestations.
+Actions for generating [L3 Build provenance](https://github.com/slsa-framework/actions/tree/main/attest/actions)
+along with other SLSA attestations.
